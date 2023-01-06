@@ -12,3 +12,6 @@
 
 4. Right click working '.uproject' and Select 'Generate VS Project files'
 .uproject 우클릭후, Generate VS Project files 누르기
+
+5. Recompile and Reload C++
+Recompile and Reload C++
